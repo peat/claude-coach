@@ -1,0 +1,24 @@
+# Personal data (user's actual session and contact files)
+sessions/20*.md
+contacts/*.md
+contacts/*.txt
+contacts/*.yaml
+!contacts/.gitkeep
+
+# Template files created by user
+templates/*.md
+templates/*.txt
+!templates/.gitkeep
+
+# Local settings
+.claude/settings.local.json
+
+# MacOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

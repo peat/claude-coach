@@ -1,0 +1,60 @@
+# Social Media Marketing Tracking
+# Last Updated: 2025-01-15
+#
+# PURPOSE:
+# Track social media post performance and pipeline impact across platforms
+# Update after each coaching session with screenshot/analytics data
+#
+# FIELD DEFINITIONS:
+# - date: Publication date (YYYY-MM-DD)
+# - platform: linkedin, twitter, mastodon, bluesky, threads, etc.
+# - title: Post title or first line
+# - type: article, text_post, poll, video, carousel, thread
+# - impressions: Total views
+# - engagement_rate: (reactions + comments + shares) / impressions * 100
+# - reactions: Total reactions/likes
+# - comments: Number of comments/replies
+# - shares: Number of reposts/retweets/shares
+# - clicks: Link clicks if applicable
+# - pipeline_impact: Any leads or opportunities generated
+# - notes: Key observations or learnings
+#
+# EXAMPLE ENTRY:
+# - date: 2025-01-10
+#   platform: linkedin
+#   title: "Why Your Engineering Team Feels Stuck"
+#   type: article
+#   impressions: 3240
+#   engagement_rate: 4.2
+#   reactions: 89
+#   comments: 32
+#   shares: 15
+#   clicks: 156
+#   pipeline_impact: |
+#     - 2 DMs from VPs asking about services
+#     - 1 discovery call booked
+#   notes: |
+#     - Strong response from leadership audience
+#     - Comments focused on "skill gap triage" concept
+#     - Consider follow-up post on solutions
+
+posts: []
+
+# ENGAGEMENT BENCHMARKS (varies by platform):
+# LinkedIn:
+#   - Poor: < 2% engagement rate
+#   - Average: 2-4% engagement rate  
+#   - Good: 4-6% engagement rate
+#   - Excellent: > 6% engagement rate
+#
+# Twitter/X:
+#   - Poor: < 1% engagement rate
+#   - Average: 1-2% engagement rate
+#   - Good: 2-3% engagement rate
+#   - Excellent: > 3% engagement rate
+#
+# CONTENT STRATEGY NOTES:
+# - Track which platforms drive pipeline activity
+# - Note optimal posting times for each platform
+# - Monitor which content types perform best per platform
+# - Target frequency varies by platform and audience

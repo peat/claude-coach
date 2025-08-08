@@ -1,0 +1,57 @@
+# Sales Pipeline - Example Company
+# Last Updated: 2025-01-15
+# 
+# PURPOSE:
+# This file tracks active sales opportunities and their progression.
+# Session notes are the SOURCE OF TRUTH - this file summarizes current state.
+#
+# FIELD DEFINITIONS:
+# - name: Opportunity identifier (use consistent naming for searchability)
+# - contacts: Array of people involved [Name (Title) - relationship notes]
+# - stage: Current position in sales process (see STAGES below)
+# - value: Estimated contract/engagement value in USD
+# - probability: Likelihood of closing (0-100%, see PROBABILITY GUIDELINES)
+# - est_close_date: Expected contract signature date (YYYY-MM-DD format)
+# - type: consulting, coaching, interim_cto, workshop, networking
+# - source: How this opportunity originated
+# - next_action: Specific action required to move forward
+# - next_action_date: When action must be completed (YYYY-MM-DD format)
+# - notes: Context, requirements, and important details (use | for multiline)
+#
+# STAGES:
+# - lead: Initial contact or interest expressed
+# - qualified: Confirmed need + budget authority + timeline discussed  
+# - proposal: Specific solution and pricing being discussed
+# - negotiation: Working through contract terms and final details
+# - closed_won: Contract signed, work beginning
+# - closed_lost: Opportunity ended (always note reason in notes)
+# - on_hold: Temporarily paused but may resume
+# - stale: No meaningful progress in 30+ days
+#
+# PROBABILITY GUIDELINES:
+# - lead: 10% (just initial interest)
+# - qualified: 30% (real need confirmed)
+# - proposal: 60% (actively discussing specifics)
+# - negotiation: 80% (finalizing details)
+# - closed_won: 100%
+# - closed_lost/on_hold/stale: 0%
+#
+# EXAMPLE ENTRY:
+# - name: TechCorp Transformation
+#   contacts:
+#     - Sarah Chen (VP Engineering) - warm intro from conference
+#     - Marcus Johnson (CTO) - decision maker
+#   stage: proposal
+#   value: 150000
+#   probability: 60
+#   est_close_date: 2025-02-15
+#   type: consulting
+#   source: Conference networking
+#   next_action: Send revised proposal with payment terms
+#   next_action_date: 2025-01-18
+#   notes: |
+#     - 200-person engineering org struggling with velocity
+#     - Looking for 3-month engagement with option to extend
+#     - Budget approved but needs board sign-off for contracts over $100k
+
+opportunities: []
